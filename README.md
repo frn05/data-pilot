@@ -5,8 +5,9 @@ Aplicação de análise de vendas com painel interativo e chat em linguagem natu
 ## Funcionalidades
 
 - Painel com receita total, pedidos concluídos, ticket médio e clientes únicos.
-- Filtro por categoria.
-- Gráfico de receita mensal e gráfico das cinco cidades com maior receita.
+- Filtros globais por categoria e período.
+- Dashboard executivo com cards de KPI, evolução mensal da receita, mix por categoria e ranking das cinco cidades.
+- Interface redesenhada com identidade visual profissional em tema escuro.
 - Indicadores extras: receita média por cliente e taxa de cancelamento.
 - Chat com chamada de ferramentas (function calling) via OpenRouter.
 - Ferramenta de consulta por intervalo de datas.
